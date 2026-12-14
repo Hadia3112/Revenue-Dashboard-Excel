@@ -24,9 +24,14 @@ This project works with a large raw sales dataset (60,000+ transaction records) 
 - Data visualization: pie charts, line charts, bar/column charts
 - Dashboard design for business decision-making
 
+## Dashboard Preview
+
+![Revenue Dashboard](Revenue%20Dashboard.PNG)
+
 ## Files
 
-- `Revenue_Dashboard.xlsx` — full interactive workbook (Raw Data + 4 chart sheets + combined Dashboard)
+- `Revenue Dashboard.xlsx` — full interactive workbook (Raw Data + 4 chart sheets + combined Dashboard)
+- `Revenue Dashboard.PNG` — dashboard preview image
 
 ## How to Use
 
@@ -36,3 +41,8 @@ This project works with a large raw sales dataset (60,000+ transaction records) 
 
 ---
 *Sample retail dataset used for portfolio/practice purposes.*
+
+## Connect
+Built by **Hadia Ahad** | Data Analyst
+- LinkedIn: [linkedin.com/in/hadia-ahad](https://www.linkedin.com/in/hadia-ahad)
+- GitHub: [github.com/Hadia3112](https://github.com/Hadia3112)
